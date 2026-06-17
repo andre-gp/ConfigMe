@@ -14,14 +14,12 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   parameterName: Window Mode
   saveKey: window-mode
-  component: {fileID: 9197481963319205126, guid: 70a7879e679800f4889da30289a569d6, type: 3}
-  defaultOption: 0
+  component: {fileID: 9197481963319205126, guid: 6dd2a107135ac3b4aaacbe0a5e32e19c, type: 3}
+  defaultOption: 1
   labeledValues:
-  - label: Exclusive Full Screen
-    value: 0
-  - label: Full Screen Window
-    value: 1
-  - label: Maximized Window
-    value: 2
   - label: Windowed
     value: 3
+  - label: Borderless Window
+    value: 1
+  - label: Full Screen
+    value: 0
